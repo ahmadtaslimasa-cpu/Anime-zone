@@ -10,3 +10,28 @@
 @media(max-width:850px){.main-nav{gap:15px}.hero{gap:10px}.hero-art{transform:scale(.88)}.coming{padding-inline:35px}}
 @media(max-width:650px){.site-header{height:70px}.menu-toggle{display:block;order:3}.header-cta{display:none}.main-nav{display:none;position:absolute;top:69px;right:0;left:0;padding:15px;background:#111426;border:1px solid var(--line);border-radius:12px;flex-direction:column;gap:12px}.main-nav.open{display:flex}.main-nav a.active:after{display:none}.hero{grid-template-columns:1fr;padding-top:55px;gap:0}.hero-copy{text-align:center}.hero-description{margin-inline:auto}.hero-actions,.hero-note{justify-content:center}.hero-art{height:330px;transform:scale(.82);margin-top:5px}.stats{padding:17px 0}.stats div{gap:7px;flex-direction:column}.stats strong{font-size:19px}.stats span{font-size:10px}.explore{padding-block:75px 65px}.section-heading{display:block}.section-heading p{margin-top:10px}.world-grid{grid-template-columns:1fr}.world-card{min-height:220px}.coming{padding:30px 25px;min-height:280px}.coming-graphic{position:absolute;left:-65px;opacity:.28}.coming-content{position:relative;z-index:1}.about{padding-block:75px}.site-footer{flex-wrap:wrap;justify-content:center;text-align:center}.site-footer p{width:100%;order:3;margin:0}.copyright{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+
+/* Bilingual homepage additions */
+.header-actions{display:flex;align-items:center;gap:12px}
+.language-toggle{min-width:42px;padding:8px 10px;border:1px solid #5ce1e655;border-radius:9px;background:#111426;color:var(--cyan);font:700 12px Arial;cursor:pointer;transition:.2s}
+.language-toggle:hover{background:#5ce1e618;border-color:var(--cyan)}
+html[lang="en"] body{font-family:Arial,"Vazirmatn",sans-serif}
+html[lang="en"] .hero{grid-template-columns:1fr 1fr}
+html[lang="en"] .hero-copy,html[lang="en"] .section-heading,html[lang="en"] .about{text-align:left}
+html[lang="en"] .hero-description,html[lang="en"] .about p{margin-left:0;margin-right:0}
+html[lang="en"] .hero-actions,html[lang="en"] .hero-note{justify-content:flex-start}
+html[lang="en"] .main-nav a.active:after{margin-left:auto;margin-right:auto}
+html[lang="en"] .stats div{border-left:0;border-right:1px solid var(--line)}
+html[lang="en"] .stats div:last-child{border:0}
+html[lang="en"] .world-card{direction:ltr;text-align:left}
+html[lang="en"] .card-arrow{right:25px;left:auto;transform:rotate(180deg)}
+html[lang="en"] .coming{direction:ltr}
+html[lang="en"] .site-footer{direction:ltr}
+@media(max-width:650px){
+  .header-actions{margin-left:auto;margin-right:12px}
+  html[lang="en"] .hero-copy,html[lang="en"] .about{text-align:center}
+  html[lang="en"] .hero-description,html[lang="en"] .about p{margin-inline:auto}
+  html[lang="en"] .hero-actions,html[lang="en"] .hero-note{justify-content:center}
+  html[lang="en"] .main-nav{right:0;left:0}
+}
