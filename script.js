@@ -53,6 +53,8 @@ async function loadAnimePosters() {
     const poster = card.querySelector(".anime-poster");
     const title = card.querySelector(".anime-info h3");
     if (!poster || !title) continue;
+    // Keep the curated poster already in the card; do not append a duplicate.
+    if (poster.querySelector(".anime-poster-image")) continue;
     try {
       const endpoint = "https://api.jikan.moe/v4/anime?q=" +
         encodeURIComponent(title.textContent.trim()) + "&limit=1&sfw";
