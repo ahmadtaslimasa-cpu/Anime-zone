@@ -190,3 +190,7 @@ html[lang="en"] .fact-card strong{text-align:left}
 .detail-source a{color:var(--cyan)}
 @media(max-width:700px){.detail-main{width:min(100% - 30px,1120px)}.detail-hero{grid-template-columns:150px 1fr;gap:20px;padding:45px 10px 35px;min-height:330px}.detail-poster-wrap{max-width:150px}.detail-intro h1{font-size:34px}.detail-lead{font-size:12px}.detail-english{font-size:11px}.detail-tags{gap:5px;margin:12px 0}.detail-tags span{font-size:9px;padding:4px 9px}.detail-actions{gap:7px}.detail-actions .button{padding:9px 11px;font-size:10px}.detail-story{grid-template-columns:1fr}.facts-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.character-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.arc-list>div{grid-template-columns:30px 1fr 65px;padding:12px}.arc-list strong{font-size:11px}.detail-section{padding:30px 0}}
 @media(max-width:420px){.detail-hero{grid-template-columns:112px 1fr;gap:14px}.detail-poster-wrap{max-width:112px;padding:4px}.detail-intro h1{font-size:29px}.detail-japanese{font-size:12px}.detail-lead{line-height:1.9}.detail-actions{flex-direction:column;align-items:flex-start}}
+
+
+/* Attack on Titan detail hero artwork */
+.detail-backdrop-aot{background-image:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://image.tmdb.org/t/p/original/gC78bsXhdU2PwT3FkLcn8R5YcHb.jpg");background-position:center 25%}
