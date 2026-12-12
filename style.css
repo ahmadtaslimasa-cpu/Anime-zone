@@ -99,3 +99,25 @@ html[lang="en"] .anime-item{text-align:left;direction:ltr}
 html[lang="en"] .anime-disclaimer{text-align:left}
 @media(max-width:900px){.anime-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.anime-list{padding-block:10px 70px}.anime-grid{gap:12px}.anime-poster{height:205px}.poster-title{font-size:24px}.anime-info{padding:13px}.anime-info h3{font-size:15px}.anime-info p{font-size:10px}}
+
+
+/* Curated five-title lists for all eight anime genres */
+.genre-anime-list{scroll-margin-top:95px}
+.genre-anime-list+.genre-anime-list{padding-top:15px}
+.genre-anime-list .anime-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.genre-anime-list .anime-poster{height:190px;justify-content:center;gap:12px;padding:18px;background:radial-gradient(circle at 75% 20%,#ffffff22,transparent 38%),linear-gradient(145deg,#292344,#111426)}
+.genre-anime-list .poster-title{font:800 19px/1.35 "Vazirmatn",Arial,sans-serif;letter-spacing:0;max-width:100%;overflow-wrap:anywhere}
+.genre-anime-list .poster-index{position:absolute;top:12px;left:15px;font:800 13px Arial;color:#ffffff99}
+.genre-anime-list .poster-sub{font-size:8px;color:#c9c4e6}
+.genre-anime-list .poster-action{background:radial-gradient(circle at 75% 20%,#ff75b544,transparent 42%),linear-gradient(145deg,#44243f,#111426)}
+.genre-anime-list .poster-adventure{background:radial-gradient(circle at 75% 20%,#5ce1e644,transparent 42%),linear-gradient(145deg,#173b49,#111426)}
+.genre-anime-list .poster-fantasy{background:radial-gradient(circle at 75% 20%,#9b7bff55,transparent 42%),linear-gradient(145deg,#302552,#111426)}
+.genre-anime-list .poster-comedy{background:radial-gradient(circle at 75% 20%,#ffd16644,transparent 42%),linear-gradient(145deg,#493b24,#111426)}
+.genre-anime-list .poster-drama{background:radial-gradient(circle at 75% 20%,#ff8c9d44,transparent 42%),linear-gradient(145deg,#482936,#111426)}
+.genre-anime-list .poster-romance{background:radial-gradient(circle at 75% 20%,#ff75b555,transparent 42%),linear-gradient(145deg,#49243e,#111426)}
+.genre-anime-list .poster-scifi{background:radial-gradient(circle at 75% 20%,#5ce1e655,transparent 42%),linear-gradient(145deg,#1c3b4a,#111426)}
+.genre-anime-list .poster-sports{background:radial-gradient(circle at 75% 20%,#9b7bff55,transparent 42%),linear-gradient(145deg,#27305a,#111426)}
+.genre-anime-list .anime-info{min-height:105px}
+.genre-anime-list .anime-info h3{font-size:14px;line-height:1.6;min-height:44px}
+@media(max-width:1000px){.genre-anime-list .anime-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.genre-anime-list .anime-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.genre-anime-list .anime-poster{height:160px}.genre-anime-list .poster-title{font-size:15px}.genre-anime-list .anime-info h3{font-size:12px}}
