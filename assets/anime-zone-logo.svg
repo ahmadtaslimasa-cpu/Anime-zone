@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+<title id="title">Anime Zone</title>
+<defs>
+ <linearGradient id="g" x1="14" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse"><stop stop-color="#b49aff"/><stop offset=".52" stop-color="#8b78ff"/><stop offset="1" stop-color="#5ce1e6"/></linearGradient>
+ <linearGradient id="shine" x1="38" y1="28" x2="91" y2="99" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#c9faff"/></linearGradient>
+</defs>
+<path d="M64 5 113 33v62l-49 28L15 95V33L64 5Z" fill="#111426" stroke="url(#g)" stroke-width="5"/>
+<path d="m64 16 39 22v52l-39 22-39-22V38l39-22Z" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1.5"/>
+<path d="M34 88 59 34h11l25 54H81l-6-14H53l-6 14H34Zm23-25h14l-7-17-7 17Z" fill="url(#shine)"/>
+<path d="m67 92 25-35H70l6-12h34L85 80h23v12H67Z" fill="url(#g)" stroke="#111426" stroke-width="2" stroke-linejoin="round"/>
+<path d="m96 18 3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Z" fill="#5ce1e6"/>
+</svg>
