@@ -37,3 +37,36 @@ html[lang="en"] .site-footer{direction:ltr}
 }
 .category-preview{padding:34px 30px;margin-bottom:18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(110deg,#14182b,#101322)}.category-preview h2{font-size:21px;margin:6px 0}.category-preview p{font-size:13px;color:var(--muted);margin:0}.category-preview:target{border-color:#9b7bff88;box-shadow:0 0 30px #9b7bff12}
 @media(max-width:650px){.category-preview{padding:25px 20px}}
+
+
+/* Logo and mixed Persian-English title fixes */
+.brand-mark{display:flex;align-items:center;justify-content:center;gap:0;line-height:1;flex-shrink:0}
+.brand-mark span{display:inline;color:#fff}
+.hero h1{direction:rtl}
+.hero h1 .gradient-text{display:inline-block;direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+html[lang="en"] .hero h1{direction:ltr}
+html[lang="en"] .hero h1 .gradient-text{direction:ltr}
+
+/* Anime genre directory */
+.anime-categories{padding-block:85px 95px}
+.genre-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.genre-card{min-height:180px;padding:21px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#171a30,#101322);position:relative;overflow:hidden;transition:transform .25s,border-color .25s,background .25s}
+.genre-card:before{content:"";position:absolute;width:135px;height:135px;border-radius:50%;filter:blur(58px);opacity:.16;top:-75px;left:-45px;transition:opacity .25s}
+.genre-card:hover{transform:translateY(-5px);border-color:#a58cff88;background:linear-gradient(145deg,#1c203a,#111626)}
+.genre-card:hover:before{opacity:.42}
+.genre-icon{display:block;font-size:27px;line-height:1.2;margin-bottom:12px;color:var(--cyan)}
+.genre-en{font:700 9px Arial,sans-serif;letter-spacing:2px;color:#8188a5}
+.genre-card h3{font-size:17px;margin:5px 0 2px}
+.genre-card p{font-size:11px;color:var(--muted);margin:0;line-height:1.9}
+.genre-action:before{background:#ff75b5}.genre-action .genre-icon{color:#ff75b5}
+.genre-adventure:before{background:#5ce1e6}.genre-adventure .genre-icon{color:#5ce1e6}
+.genre-fantasy:before{background:#9b7bff}.genre-fantasy .genre-icon{color:#b49aff}
+.genre-comedy:before{background:#ffd166}.genre-comedy .genre-icon{color:#ffd166}
+.genre-drama:before{background:#ff8c9d}.genre-drama .genre-icon{color:#ff8c9d}
+.genre-romance:before{background:#ff75b5}.genre-romance .genre-icon{color:#ff75b5}
+.genre-scifi:before{background:#5ce1e6}.genre-scifi .genre-icon{color:#5ce1e6}
+.genre-sports:before{background:#9b7bff}.genre-sports .genre-icon{color:#9b7bff}
+html[lang="en"] .genre-card{text-align:left;direction:ltr}
+html[lang="en"] .genre-card:before{left:-45px;right:auto}
+@media(max-width:850px){.genre-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.anime-categories{padding-block:65px}.genre-grid{gap:11px}.genre-card{min-height:165px;padding:17px}.genre-card h3{font-size:15px}.genre-card p{font-size:10px}}
