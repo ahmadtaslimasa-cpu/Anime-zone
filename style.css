@@ -147,7 +147,7 @@ html[lang="en"] .anime-disclaimer{text-align:left}
 .anime-item-link{display:block;color:inherit;text-decoration:none}
 .detail-main{width:min(1120px,calc(100% - 48px));margin:0 auto 80px}
 .detail-hero{min-height:440px;display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:center;padding:65px 30px 55px;position:relative;isolation:isolate}
-.detail-backdrop{position:absolute;inset:20px 0 0;background:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://image.tmdb.org/t/p/original/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg") center 28%/cover;opacity:.34;z-index:-1;border-radius:22px}
+.detail-backdrop{position:absolute;inset:20px 0 0;background:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://image.tmdb.org/t/p/w1280/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg") center 28%/cover;opacity:.34;z-index:-1;border-radius:22px}
 .detail-poster-wrap{width:100%;max-width:260px;justify-self:center;padding:8px;border:1px solid #ffffff25;border-radius:17px;background:#111426;box-shadow:0 20px 65px #0008}
 .detail-poster{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:11px}
 .detail-intro{max-width:680px}
@@ -193,10 +193,10 @@ html[lang="en"] .fact-card strong{text-align:left}
 
 
 /* Attack on Titan detail hero artwork */
-.detail-backdrop-aot{background-image:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://image.tmdb.org/t/p/original/gC78bsXhdU2PwT3FkLcn8R5YcHb.jpg");background-position:center 25%}
+.detail-backdrop-aot{background-image:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://image.tmdb.org/t/p/w1280/gC78bsXhdU2PwT3FkLcn8R5YcHb.jpg");background-position:center 25%}
 
 
 /* Dedicated hero artwork for the remaining Action anime profiles */
 .jujutsu-backdrop{background-image:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://i.pinimg.com/736x/41/a0/c0/41a0c05471e2134d17e26ec3e5c23e27.jpg");background-position:center 25%}
-.solo-backdrop{background-image:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://image.tmdb.org/t/p/original/AsWRGggKBEjHlien9NrxWjqLur8.jpg");background-position:center 25%}
-.bleach-backdrop{background-image:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://image.tmdb.org/t/p/original/ekp9PbSODHiTXXqnHJ4Sq6YHkhq.jpg");background-position:center 25%}
+.solo-backdrop{background-image:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://image.tmdb.org/t/p/w1280/AsWRGggKBEjHlien9NrxWjqLur8.jpg");background-position:center 25%}
+.bleach-backdrop{background-image:linear-gradient(90deg,rgba(9,11,22,.95),rgba(9,11,22,.78)),url("https://image.tmdb.org/t/p/w1280/ekp9PbSODHiTXXqnHJ4Sq6YHkhq.jpg");background-position:center 25%}
