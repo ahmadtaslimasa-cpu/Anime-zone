@@ -133,3 +133,11 @@ html[lang="en"] .anime-disclaimer{text-align:left}
 .genre-page-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:1000px){.genre-page-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:650px){.genre-header{width:calc(100% - 28px)}.genre-header-actions{gap:8px}.genre-header .header-cta{font-size:10px;padding:8px 9px}.genre-page{width:calc(100% - 28px);padding-top:24px}.genre-page-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.genre-page-heading{display:block}.genre-page-heading p{margin-top:5px}}
+
+
+/* Real anime artwork on genre cards, with readable title overlays */
+.genre-page-grid .anime-poster{isolation:isolate}
+.genre-page-grid .anime-poster-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .35s ease}
+.genre-page-grid .anime-item:hover .anime-poster-image{transform:scale(1.045)}
+.genre-page-grid .anime-poster:after{z-index:1;inset:0;width:auto;height:auto;border-radius:0;background:linear-gradient(180deg,rgba(5,7,15,.04) 20%,rgba(5,7,15,.18) 48%,rgba(5,7,15,.9) 100%);filter:none;pointer-events:none}
+.genre-page-grid .anime-poster > :not(.anime-poster-image){position:relative;z-index:2}
