@@ -70,3 +70,32 @@ html[lang="en"] .genre-card{text-align:left;direction:ltr}
 html[lang="en"] .genre-card:before{left:-45px;right:auto}
 @media(max-width:850px){.genre-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.anime-categories{padding-block:65px}.genre-grid{gap:11px}.genre-card{min-height:165px;padding:17px}.genre-card h3{font-size:15px}.genre-card p{font-size:10px}}
+
+
+/* Featured anime cards */
+.anime-list{padding-block:20px 95px}
+.anime-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.anime-item{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:linear-gradient(155deg,#171a30,#101322);transition:transform .25s,border-color .25s}
+.anime-item:hover{transform:translateY(-6px);border-color:#9b7bff88}
+.anime-poster{height:235px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:20px 12px;text-align:center;isolation:isolate}
+.anime-poster:before,.anime-poster:after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(1px)}
+.anime-poster:before{width:210px;height:210px;top:-75px;right:-50px;border:1px solid #ffffff44;box-shadow:0 0 0 18px #ffffff08,0 0 0 38px #ffffff05}
+.anime-poster:after{width:160px;height:160px;bottom:15px;left:-70px;background:#ffffff12;filter:blur(30px)}
+.poster-mark{position:absolute;top:15px;left:18px;font-size:58px;font-weight:900;opacity:.3;color:#fff}
+.poster-title{font:900 28px/.95 Arial,sans-serif;letter-spacing:-1px;text-shadow:0 3px 20px #0009}
+.poster-sub{font:700 8px Arial,sans-serif;letter-spacing:3px;margin-top:12px;opacity:.8}
+.poster-demon{background:radial-gradient(ellipse at 70% 22%,#ed6a46 0,#8d273d 35%,#191426 78%)}
+.poster-aot{background:radial-gradient(ellipse at 30% 25%,#b4a078 0,#505044 35%,#151b27 78%)}
+.poster-solo{background:radial-gradient(ellipse at 65% 20%,#4279c7 0,#1d315d 42%,#0b1020 82%)}
+.poster-bleach{background:radial-gradient(ellipse at 50% 20%,#a7d6e8 0,#45647d 38%,#17182a 80%)}
+.anime-info{padding:16px}
+.anime-type{font:700 9px Arial,sans-serif;letter-spacing:1.5px;color:var(--cyan)}
+.anime-info h3{font-size:17px;margin:6px 0}
+.anime-info p{font-size:11px;color:var(--muted);line-height:1.9;min-height:44px;margin:0 0 12px}
+.anime-tags{display:flex;gap:7px;flex-wrap:wrap}
+.anime-tags span{font:700 9px Arial,sans-serif;padding:4px 8px;border:1px solid #9b7bff44;border-radius:20px;color:#c7b9ff}
+.anime-disclaimer{font-size:10px;color:#8188a5;margin-top:18px}
+html[lang="en"] .anime-item{text-align:left;direction:ltr}
+html[lang="en"] .anime-disclaimer{text-align:left}
+@media(max-width:900px){.anime-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.anime-list{padding-block:10px 70px}.anime-grid{gap:12px}.anime-poster{height:205px}.poster-title{font-size:24px}.anime-info{padding:13px}.anime-info h3{font-size:15px}.anime-info p{font-size:10px}}
