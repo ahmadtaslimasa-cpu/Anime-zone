@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Anime Zone؛ دنیای انیمه، گیمینگ و تکنولوژی در یک‌جا.">
   <meta name="theme-color" content="#090b16">
-  <title>Anime Zone | دنیای انیمه و گیمینگ</title>
+  <title>Anime Zone | Anime, Gaming & Tech</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -13,83 +13,84 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <div class="page-glow glow-one"></div>
-  <div class="page-glow glow-two"></div>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
   <header class="site-header">
-    <a class="brand" href="#" aria-label="Anime Zone خانه">
-      <span class="brand-mark">A<span>Z</span></span>
-      <span class="brand-name">ANIME<span>ZONE</span></span>
+    <a class="brand" href="#home" aria-label="Anime Zone home">
+      <span class="brand-mark">A<span>Z</span></span><span class="brand-name">ANIME<span>ZONE</span></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav class="main-nav" id="mainNav">
-      <a class="active" href="#home">خانه</a>
-      <a href="#anime">انیمه</a>
-      <a href="#gaming">گیمینگ</a>
-      <a href="#technology">تکنولوژی</a>
-      <a href="#about">درباره ما</a>
+      <a class="active" href="#home" data-fa="خانه" data-en="Home">خانه</a>
+      <a href="#anime" data-fa="انیمه" data-en="Anime">انیمه</a>
+      <a href="#gaming" data-fa="گیمینگ" data-en="Gaming">گیمینگ</a>
+      <a href="#technology" data-fa="تکنولوژی" data-en="Technology">تکنولوژی</a>
+      <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
     </nav>
-    <a class="header-cta" href="#explore">شروع ماجراجویی <span>↗</span></a>
+    <div class="header-actions">
+      <button class="language-toggle" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="header-cta" href="#explore"><span data-fa="شروع ماجراجویی" data-en="Explore now">شروع ماجراجویی</span> <span>↗</span></a>
+    </div>
   </header>
 
   <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="pulse-dot"></span> دنیای مورد علاقه‌ات، یک‌جا</div>
-        <h1>وارد دنیای <span class="gradient-text">Anime Zone</span> شو.</h1>
-        <p class="hero-description">اینجا نقطه‌ی تلاقی انیمه، بازی و تکنولوژیه؛ جایی برای کشف چیزهای تازه، پیدا کردن پیشنهادهای جذاب و لذت بردن از دنیای سرگرمی.</p>
+        <div class="eyebrow"><span class="pulse-dot"></span><span data-fa="دنیای مورد علاقه‌ات، یک‌جا" data-en="Your favorite worlds, all in one place">دنیای مورد علاقه‌ات، یک‌جا</span></div>
+        <h1 data-fa="وارد دنیای" data-en="Enter the world of">وارد دنیای <span class="gradient-text">Anime Zone</span> شو.</h1>
+        <p class="hero-description" data-fa="اینجا نقطه‌ی تلاقی انیمه، بازی و تکنولوژیه؛ جایی برای کشف چیزهای تازه، پیدا کردن پیشنهادهای جذاب و لذت بردن از دنیای سرگرمی." data-en="The meeting point of anime, gaming, and technology. Discover new things, find exciting recommendations, and enjoy the world of entertainment.">اینجا نقطه‌ی تلاقی انیمه، بازی و تکنولوژیه؛ جایی برای کشف چیزهای تازه، پیدا کردن پیشنهادهای جذاب و لذت بردن از دنیای سرگرمی.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#explore">کشف دنیای ما <span>←</span></a>
-          <a class="button button-ghost" href="#about">بیشتر بدان</a>
+          <a class="button button-primary" href="#explore"><span data-fa="کشف دنیای ما" data-en="Explore our world">کشف دنیای ما</span> <span>←</span></a>
+          <a class="button button-ghost" href="#about" data-fa="بیشتر بدان" data-en="Learn more">بیشتر بدان</a>
         </div>
-        <div class="hero-note"><span class="note-icon">✦</span><span>برای طرفدارهای دنیای سرگرمی ساخته شده</span></div>
+        <div class="hero-note"><span class="note-icon">✦</span><span data-fa="برای طرفدارهای دنیای سرگرمی ساخته شده" data-en="Made for fans of entertainment">برای طرفدارهای دنیای سرگرمی ساخته شده</span></div>
       </div>
-      <div class="hero-art" aria-label="تصویر گرافیکی انتزاعی Anime Zone">
+      <div class="hero-art" aria-label="Anime Zone graphic">
         <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
         <div class="hero-core"><span class="core-kicker">WELCOME TO</span><strong>ANIME<br><i>ZONE</i></strong><span class="core-line"></span><small>ANIME · GAMES · TECH</small></div>
-        <div class="float-card card-top"><span>✦</span><div><b>EXPLORE</b><small>دنیای تازه</small></div></div>
-        <div class="float-card card-bottom"><span>◈</span><div><b>LEVEL UP</b><small>همیشه در حال پیشرفت</small></div></div>
+        <div class="float-card card-top"><span>✦</span><div><b>EXPLORE</b><small data-fa="دنیای تازه" data-en="New worlds">دنیای تازه</small></div></div>
+        <div class="float-card card-bottom"><span>◈</span><div><b>LEVEL UP</b><small data-fa="همیشه در حال پیشرفت" data-en="Keep leveling up">همیشه در حال پیشرفت</small></div></div>
         <div class="spark spark-one">✧</div><div class="spark spark-two">✦</div>
       </div>
     </section>
 
-    <section class="stats section-wrap" aria-label="موضوعات سایت">
-      <div><strong>01</strong><span>دنیای انیمه</span></div>
-      <div><strong>02</strong><span>دنیای گیمینگ</span></div>
-      <div><strong>03</strong><span>دنیای تکنولوژی</span></div>
+    <section class="stats section-wrap" aria-label="Website categories">
+      <div><strong>01</strong><span data-fa="دنیای انیمه" data-en="Anime world">دنیای انیمه</span></div>
+      <div><strong>02</strong><span data-fa="دنیای گیمینگ" data-en="Gaming world">دنیای گیمینگ</span></div>
+      <div><strong>03</strong><span data-fa="دنیای تکنولوژی" data-en="Tech world">دنیای تکنولوژی</span></div>
     </section>
 
     <section class="explore section-wrap" id="explore">
       <div class="section-heading">
-        <div><span class="section-kicker">CHOOSE YOUR WORLD</span><h2>از کجا شروع کنیم؟</h2></div>
-        <p>یکی از دنیاها رو انتخاب کن و ماجراجویی رو شروع کن.</p>
+        <div><span class="section-kicker">CHOOSE YOUR WORLD</span><h2 data-fa="از کجا شروع کنیم؟" data-en="Where do we start?">از کجا شروع کنیم؟</h2></div>
+        <p data-fa="یکی از دنیاها رو انتخاب کن و ماجراجویی رو شروع کن." data-en="Choose a world and start your adventure.">یکی از دنیاها رو انتخاب کن و ماجراجویی رو شروع کن.</p>
       </div>
       <div class="world-grid">
-        <a class="world-card anime-card" href="#anime" id="anime">
+        <a class="world-card anime-card" href="#anime-content" id="anime">
           <div class="world-symbol">ア</div><span class="world-number">01 / ANIME</span>
-          <h3>دنیای انیمه</h3><p>معرفی، بررسی و پیشنهاد انیمه‌هایی که ارزش دیدن دارن.</p><span class="card-arrow">←</span>
+          <h3 data-fa="دنیای انیمه" data-en="Anime World">دنیای انیمه</h3><p data-fa="معرفی، بررسی و پیشنهاد انیمه‌هایی که ارزش دیدن دارن." data-en="Discover reviews, introductions, and anime worth watching.">معرفی، بررسی و پیشنهاد انیمه‌هایی که ارزش دیدن دارن.</p><span class="card-arrow">←</span>
         </a>
-        <a class="world-card gaming-card" href="#gaming" id="gaming">
+        <a class="world-card gaming-card" href="#gaming-content" id="gaming">
           <div class="world-symbol">⌘</div><span class="world-number">02 / GAMING</span>
-          <h3>دنیای گیمینگ</h3><p>از بازی‌های موبایل تا دنیای کامپیوتر و کنسول.</p><span class="card-arrow">←</span>
+          <h3 data-fa="دنیای گیمینگ" data-en="Gaming World">دنیای گیمینگ</h3><p data-fa="از بازی‌های موبایل تا دنیای کامپیوتر و کنسول." data-en="From mobile games to PC and console adventures.">از بازی‌های موبایل تا دنیای کامپیوتر و کنسول.</p><span class="card-arrow">←</span>
         </a>
-        <a class="world-card tech-card" href="#technology" id="technology">
+        <a class="world-card tech-card" href="#technology-content" id="technology">
           <div class="world-symbol">⌬</div><span class="world-number">03 / TECH</span>
-          <h3>دنیای تکنولوژی</h3><p>ترفندها، ابزارها و خبرهای جذاب دنیای فناوری.</p><span class="card-arrow">←</span>
+          <h3 data-fa="دنیای تکنولوژی" data-en="Tech World">دنیای تکنولوژی</h3><p data-fa="ترفندها، ابزارها و خبرهای جذاب دنیای فناوری." data-en="Useful tips, tools, and exciting technology news.">ترفندها، ابزارها و خبرهای جذاب دنیای فناوری.</p><span class="card-arrow">←</span>
         </a>
       </div>
     </section>
 
     <section class="coming section-wrap">
-      <div class="coming-content"><span class="section-kicker">COMING SOON</span><h2>ماجراجویی تازه‌ای<br>در راهه.</h2><p>این فقط شروع Anime Zone است. بخش‌های جدید و محتوای جذاب‌تر به‌زودی اضافه می‌شن.</p></div>
+      <div class="coming-content"><span class="section-kicker">COMING SOON</span><h2 data-fa="ماجراجویی تازه‌ای<br>در راهه." data-en="A new adventure<br>is on the way.">ماجراجویی تازه‌ای<br>در راهه.</h2><p data-fa="این فقط شروع Anime Zone است. بخش‌های جدید و محتوای جذاب‌تر به‌زودی اضافه می‌شن." data-en="This is only the beginning of Anime Zone. New sections and exciting content are coming soon.">این فقط شروع Anime Zone است. بخش‌های جدید و محتوای جذاب‌تر به‌زودی اضافه می‌شن.</p></div>
       <div class="coming-graphic"><div class="ring"></div><div class="coming-star">✦</div><span>YOUR NEXT<br>FAVORITE<br>PLACE</span></div>
     </section>
 
     <section class="about section-wrap" id="about">
-      <span class="section-kicker">ABOUT ANIME ZONE</span><h2>ساخته‌شده برای <span class="gradient-text">کنجکاوها.</span></h2>
-      <p>Anime Zone یک پروژه‌ی مستقل برای جمع کردن سه دنیای هیجان‌انگیز کنار همه. قراره با هم یاد بگیریم، کشف کنیم و از سرگرمی لذت ببریم.</p>
+      <span class="section-kicker">ABOUT ANIME ZONE</span><h2 data-fa="ساخته‌شده برای" data-en="Made for the">ساخته‌شده برای <span class="gradient-text" data-fa="کنجکاوها." data-en="Curious.">کنجکاوها.</span></h2>
+      <p data-fa="Anime Zone یک پروژه‌ی مستقل برای جمع کردن سه دنیای هیجان‌انگیز کنار همه. قراره با هم یاد بگیریم، کشف کنیم و از سرگرمی لذت ببریم." data-en="Anime Zone is an independent project bringing three exciting worlds together. Let's learn, discover, and enjoy entertainment.">Anime Zone یک پروژه‌ی مستقل برای جمع کردن سه دنیای هیجان‌انگیز کنار همه. قراره با هم یاد بگیریم، کشف کنیم و از سرگرمی لذت ببریم.</p>
     </section>
   </main>
 
-  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">A<span>Z</span></span><span class="brand-name">ANIME<span>ZONE</span></span></a><p>دنیای انیمه، گیمینگ و تکنولوژی.</p><span class="copyright">© 2026 Anime Zone · ساخته‌شده با علاقه</span></footer>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">A<span>Z</span></span><span class="brand-name">ANIME<span>ZONE</span></span></a><p data-fa="دنیای انیمه، گیمینگ و تکنولوژی." data-en="The world of anime, gaming, and technology.">دنیای انیمه، گیمینگ و تکنولوژی.</p><span class="copyright">© 2026 Anime Zone · Made with passion</span></footer>
 </body>
 </html>
