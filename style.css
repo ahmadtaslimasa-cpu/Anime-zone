@@ -220,3 +220,5 @@ html[lang="en"] .fact-card strong{text-align:left}
 .featured-anime-info h3{margin:0;font:700 12px/1.5 Arial,sans-serif;direction:ltr;text-align:left;overflow-wrap:anywhere}
 .featured-anime-info small{color:var(--muted);font:10px Arial,sans-serif;white-space:nowrap}
 @media(max-width:650px){.featured-anime{padding-block:40px 30px}.featured-anime-grid{gap:11px}.featured-anime-card{flex-basis:155px}.featured-anime-info{padding:10px}.featured-anime-info h3{font-size:11px}.featured-anime-poster span{font-size:9px}}
+
+.footer-brand .brand-logo{width:32px;height:32px}
