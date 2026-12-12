@@ -35,3 +35,5 @@ html[lang="en"] .site-footer{direction:ltr}
   html[lang="en"] .hero-actions,html[lang="en"] .hero-note{justify-content:center}
   html[lang="en"] .main-nav{right:0;left:0}
 }
+.category-preview{padding:34px 30px;margin-bottom:18px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(110deg,#14182b,#101322)}.category-preview h2{font-size:21px;margin:6px 0}.category-preview p{font-size:13px;color:var(--muted);margin:0}.category-preview:target{border-color:#9b7bff88;box-shadow:0 0 30px #9b7bff12}
+@media(max-width:650px){.category-preview{padding:25px 20px}}
