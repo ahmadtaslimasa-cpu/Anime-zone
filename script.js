@@ -45,3 +45,37 @@ if (menuToggle && mainNav) {
 }
 
 setLanguage("fa");
+
+// Load anime cover artwork from the Jikan (MyAnimeList) public anime database.
+async function loadAnimePosters() {
+  const cards = [...document.querySelectorAll(".anime-item")];
+  for (const card of cards) {
+    const poster = card.querySelector(".anime-poster");
+    const title = card.querySelector(".anime-info h3");
+    if (!poster || !title) continue;
+    try {
+      const endpoint = "https://api.jikan.moe/v4/anime?q=" +
+        encodeURIComponent(title.textContent.trim()) + "&limit=1&sfw";
+      const response = await fetch(endpoint);
+      if (!response.ok) throw new Error("Poster service unavailable");
+      const result = await response.json();
+      const imageUrl = result.data?.[0]?.images?.jpg?.large_image_url ||
+        result.data?.[0]?.images?.jpg?.image_url;
+      if (!imageUrl) continue;
+      const image = document.createElement("img");
+      image.className = "anime-poster-image";
+      image.src = imageUrl;
+      image.alt = title.textContent.trim() + " official key visual";
+      image.loading = "lazy";
+      image.referrerPolicy = "no-referrer";
+      image.onerror = () => image.remove();
+      poster.prepend(image);
+    } catch (error) {
+      // Keep the designed gradient poster as a graceful fallback.
+    }
+    // Stay within the public API's request rate limit.
+    await new Promise(resolve => setTimeout(resolve, 400));
+  }
+}
+
+loadAnimePosters();
