@@ -121,3 +121,15 @@ html[lang="en"] .anime-disclaimer{text-align:left}
 .genre-anime-list .anime-info h3{font-size:14px;line-height:1.6;min-height:44px}
 @media(max-width:1000px){.genre-anime-list .anime-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:650px){.genre-anime-list .anime-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.genre-anime-list .anime-poster{height:160px}.genre-anime-list .poster-title{font-size:15px}.genre-anime-list .anime-info h3{font-size:12px}}
+
+
+/* Dedicated genre pages */
+.genre-header-actions{display:flex;align-items:center;gap:12px}
+.genre-page{min-height:65vh;padding-top:38px;padding-bottom:90px}
+.back-link{display:inline-flex;color:var(--cyan);font-size:12px;margin:4px 0 28px}
+.back-link:hover{color:#fff}
+.genre-page-heading{margin-bottom:28px}
+.genre-page-heading h1{font-size:clamp(32px,4vw,48px);margin:8px 0}
+.genre-page-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1000px){.genre-page-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.genre-header{width:calc(100% - 28px)}.genre-header-actions{gap:8px}.genre-header .header-cta{font-size:10px;padding:8px 9px}.genre-page{width:calc(100% - 28px);padding-top:24px}.genre-page-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.genre-page-heading{display:block}.genre-page-heading p{margin-top:5px}}
