@@ -255,3 +255,9 @@ html[lang="en"] .news-art{align-items:flex-start;direction:ltr}
 html[lang="en"] .news-meta{direction:ltr}
 @media(max-width:900px){.anime-news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-card:last-child{grid-column:1/-1}.news-card:last-child .news-art{height:165px}}
 @media(max-width:600px){.anime-news{padding-block:40px 35px}.anime-news-grid{grid-template-columns:1fr;gap:14px}.news-card:last-child{grid-column:auto}.news-art{height:165px;padding:21px}.news-art strong{font-size:31px}.news-card-body{padding:16px}.news-card-body h3{font-size:14px}.news-card:last-child .news-art{height:165px}}
+
+
+/* Local visual fallback for poster images blocked by external hosts */
+.anime-poster-image.poster-fallback-active,
+.featured-anime-poster img.poster-fallback-active,
+.detail-poster.poster-fallback-active{object-fit:cover;background:#111426}
