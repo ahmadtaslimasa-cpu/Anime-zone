@@ -222,3 +222,36 @@ html[lang="en"] .fact-card strong{text-align:left}
 @media(max-width:650px){.featured-anime{padding-block:40px 30px}.featured-anime-grid{gap:11px}.featured-anime-card{flex-basis:155px}.featured-anime-info{padding:10px}.featured-anime-info h3{font-size:11px}.featured-anime-poster span{font-size:9px}}
 
 .footer-brand .brand-logo{width:32px;height:32px}
+
+
+/* Latest anime news section */
+.anime-news{padding-block:58px 52px;scroll-margin-top:90px}
+.anime-news-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.news-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:linear-gradient(155deg,#171a30,#101322);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.news-card:hover{transform:translateY(-5px);border-color:#9b7bff88;box-shadow:0 18px 42px #05071366}
+.news-art{height:190px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:24px 26px;isolation:isolate;color:#fff}
+.news-art:before,.news-art:after{content:"";position:absolute;z-index:-1;border-radius:50%;pointer-events:none}
+.news-art:before{width:230px;height:230px;right:-48px;top:-105px;border:1px solid #ffffff3d;box-shadow:0 0 0 18px #ffffff08,0 0 0 38px #ffffff05}
+.news-art:after{width:190px;height:190px;left:-75px;bottom:-115px;background:#ffffff20;filter:blur(35px)}
+.news-art-kicker{font:800 9px Arial,sans-serif;letter-spacing:3px;color:#ffffffb8;margin-bottom:12px}
+.news-art strong{font:900 clamp(25px,3vw,37px)/.98 Arial,sans-serif;letter-spacing:-1.5px;text-shadow:0 3px 20px #0005}
+.news-art strong i{font-style:normal;color:#ffffffa8}
+.news-art-mark{position:absolute;right:25px;top:15px;font-size:70px;font-weight:900;color:#ffffff24}
+.news-art>small{font:800 9px Arial,sans-serif;letter-spacing:2px;color:#ffffffb8;margin-top:14px}
+.news-demon .news-art{background:radial-gradient(ellipse at 75% 30%,#e76b4c 0,#852d48 38%,#191426 82%)}
+.news-winter .news-art{background:radial-gradient(ellipse at 75% 30%,#66b9dc 0,#354e83 40%,#111a35 84%)}
+.news-vigilantes .news-art{background:radial-gradient(ellipse at 75% 30%,#a58cff 0,#51417f 42%,#17172e 84%)}
+.news-card-body{padding:19px 20px 20px;display:flex;flex-direction:column;height:calc(100% - 190px)}
+.news-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--muted);font-size:10px}
+.news-meta>span{padding:5px 9px;border-radius:20px;border:1px solid #9b7bff55;color:#c9baff;background:#9b7bff0c}
+.news-meta time{font:10px Arial,sans-serif;white-space:nowrap}
+.news-card-body h3{font-size:15px;line-height:1.9;margin:13px 0 8px;color:#f1f1fb}
+.news-card-body p{font-size:11px;line-height:2.1;color:var(--muted);margin:0 0 17px;flex:1}
+.news-card-body>a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:13px;border-top:1px solid var(--line);font-size:11px;font-weight:800;color:var(--cyan);text-decoration:none}
+.news-card-body>a:hover{color:#fff}
+.news-source-note{font-size:10px;line-height:1.9;color:#7f86a2;margin:16px 0 0}
+html[lang="en"] .news-card-body{text-align:left;direction:ltr}
+html[lang="en"] .news-art{align-items:flex-start;direction:ltr}
+html[lang="en"] .news-meta{direction:ltr}
+@media(max-width:900px){.anime-news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-card:last-child{grid-column:1/-1}.news-card:last-child .news-art{height:165px}}
+@media(max-width:600px){.anime-news{padding-block:40px 35px}.anime-news-grid{grid-template-columns:1fr;gap:14px}.news-card:last-child{grid-column:auto}.news-art{height:165px;padding:21px}.news-art strong{font-size:31px}.news-card-body{padding:16px}.news-card-body h3{font-size:14px}.news-card:last-child .news-art{height:165px}}
