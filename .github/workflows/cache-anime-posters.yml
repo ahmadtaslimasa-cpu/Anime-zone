@@ -1,0 +1,39 @@
+name: Cache anime posters locally
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/download-posters.py"
+      - ".github/workflows/cache-anime-posters.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  download-and-commit:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Check out Anime Zone
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download anime covers into the repository
+        run: python scripts/download-posters.py
+      - name: Commit local poster files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/posters/*.jpg
+          if git diff --cached --quiet; then
+            echo "No poster files changed."
+          else
+            git commit -m "Cache anime poster images locally"
+            git push
+          fi
